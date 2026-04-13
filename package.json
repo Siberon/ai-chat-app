@@ -1,0 +1,17 @@
+{
+  "name": "chat-ai-app",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "apps/api"
+  ],
+  "scripts": {
+    "dev": "concurrently -n web,api -c blue,green \"npm run dev --workspace apps/web\" \"npm run dev --workspace apps/api\"",
+    "build": "npm run build --workspace apps/web && npm run build --workspace apps/api",
+    "lint": "npm run lint --workspace apps/web && npm run lint --workspace apps/api",
+    "start": "concurrently -n web,api -c blue,green \"npm run start --workspace apps/web\" \"npm run start --workspace apps/api\""
+  },
+  "devDependencies": {
+    "concurrently": "latest"
+  }
+}
