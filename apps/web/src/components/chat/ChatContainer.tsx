@@ -100,7 +100,7 @@ export function ChatContainer() {
   }
 
   return (
-    <section className="w-full space-y-4">
+    <section className="flex h-full w-full flex-col space-y-4">
       <header className="space-y-3">
         <div className="inline-flex rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700 dark:border-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-300">
           Streaming AI Chat
